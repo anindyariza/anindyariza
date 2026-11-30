@@ -1,4 +1,4 @@
-<h1 align="center">Hi, I'm anindya</h1>
+<h1 align="center">Hi, I'm Anindya</h1>
 <h3 align="center">I am a beginner programmer with an interest in data science and machine learning.</h3>
 
 - I am currently pursuing an undergraduate degree at the **Kalimantan Institute of Technology.**
