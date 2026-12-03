@@ -1,5 +1,5 @@
-<!-- Character Illustration Flush to Footer -->
-<img align="right" width="275px" src="./character.png" alt="Character Illustration" />
+<!-- Character Illustration Flush to Bottom Footer -->
+<img align="right" width="285px" src="./character.png" alt="Character Illustration" />
 
 <!-- Hero Introduction -->
 <h3>
@@ -8,7 +8,7 @@
 </h3>
 
 <p>
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=14&duration=2800&pause=1000&color=79C0FF&vCenter=true&width=390&height=22&lines=%3E+Beginner+Programmer;%3E+Data+Science+%26+Machine+Learning;%3E+Kalimantan+Institute+of+Technology" alt="Typing Terminal" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=14&duration=2800&pause=1000&color=89B4FA&vCenter=true&width=390&height=22&lines=%3E+Beginner+Programmer;%3E+Data+Science+%26+Machine+Learning;%3E+Kalimantan+Institute+of+Technology" alt="Typing Terminal" />
 </p>
 
 <p>
@@ -22,9 +22,9 @@
 
 <p>
   <a href="https://instagram.com/gkitemnina" target="_blank">
-    <img src="https://img.shields.io/badge/Instagram-%40gkitemnina-161b22?style=flat-square&logo=instagram&logoColor=79C0FF" alt="Instagram" />
+    <img src="https://img.shields.io/badge/Instagram-%40gkitemnina-161b22?style=flat-square&logo=instagram&logoColor=89B4FA" alt="Instagram" />
   </a>
-  <img src="https://komarev.com/ghpvc/?username=anindyariza&label=VIEWS&color=1f6feb&style=flat-square" alt="Profile Views" />
+  <img src="https://komarev.com/ghpvc/?username=anindyariza&label=VIEWS&color=2b4c7e&style=flat-square" alt="Profile Views" />
 </p>
 
 <!-- Compact Tech Stack Section -->
@@ -56,5 +56,5 @@
   <img src="https://img.shields.io/badge/Photoshop-161b22?style=flat-square&logo=adobephotoshop&logoColor=31A8FF" alt="Photoshop" />
 </p>
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0d1117,50:1f6feb,82:79c0ff,100:0d1117&height=6" width="100%" alt="Compact Footer Line" />
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0d1117,28:1e355e,58:5678b8,74:89b4fa,84:c8a464,92:8c2738,100:1c1a24&height=10" width="100%" alt="Character Palette Footer" />
 </div>
