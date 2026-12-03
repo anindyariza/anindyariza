@@ -1,4 +1,4 @@
-<!-- Character Illustration Anchored Flush to Footer -->
+<!-- Character Illustration Anchored Flush to Bottom -->
 <img align="right" width="335px" src="./character.png" alt="Character Illustration" />
 
 <!-- Hero Introduction -->
@@ -57,8 +57,6 @@
   <img src="https://img.shields.io/badge/Figma-161b22?style=for-the-badge&logo=figma&logoColor=F24E1E" alt="Figma" />
   <img src="https://img.shields.io/badge/Photoshop-161b22?style=for-the-badge&logo=adobephotoshop&logoColor=31A8FF" alt="Photoshop" />
 </p>
-<br clear="right"/>
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0d1117,45:1f6feb,82:79c0ff,100:1e3a8a&height=4" width="100%" alt="Glow Line" /><br/>
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0d1117,50:161b22,100:0d1117&height=28" width="100%" alt="Footer Dock" />
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:161b22,55:1e3a8a,82:58a6ff,100:161b22&height=14" width="100%" alt="Footer Accent Bar" />
 </div>
