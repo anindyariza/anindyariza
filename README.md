@@ -1,7 +1,7 @@
-<!-- Character Illustration Aligned to Hero Height -->
-<img align="right" width="155px" src="./character.png" alt="Character Illustration" />
+<!-- Character Illustration Spanning Full Height to Bottom Border -->
+<img align="right" width="335px" src="./character.png" alt="Character Illustration" />
 
-<!-- Hero Introduction (Using H3 to avoid GitHub's full-width H2 underline) -->
+<!-- Hero Introduction -->
 <h3>
   Hi, I'm Anindya 
   <img src="https://raw.githubusercontent.com/MartinHeinz/MartinHeinz/master/wave.gif" width="24px" alt="Waving Hand" />
@@ -58,9 +58,9 @@
   <img src="https://img.shields.io/badge/Photoshop-161b22?style=for-the-badge&logo=adobephotoshop&logoColor=31A8FF" alt="Photoshop" />
 </p>
 
-<br/>
+<br clear="right"/>
 
-<!-- Footer Wave -->
+<!-- Bottom Border Wave -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1e3a8a,100:79c0ff&height=70&section=footer&animation=fadeIn" width="100%" alt="Footer Wave" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1e3a8a,100:79c0ff&height=55&section=footer&animation=fadeIn" width="100%" alt="Footer Wave" />
 </div>
