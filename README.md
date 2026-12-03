@@ -3,38 +3,34 @@
   <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="Top Divider" />
 </div>
 
-<!-- Header Section -->
+<!-- Hero Bento Card: Bio (Left) + Character PNG (Right) -->
 <table>
   <tr>
-    <td width="62%" valign="middle">
+    <td width="63%" valign="middle">
       <h2>
         Hi, I'm Anindya 
         <img src="https://raw.githubusercontent.com/MartinHeinz/MartinHeinz/master/wave.gif" width="28px" alt="Waving Hand" />
       </h2>
       <p>
-        <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=15&duration=2800&pause=1000&color=58A6FF&vCenter=true&width=440&height=26&lines=%3E+Beginner+Programmer;%3E+Data+Science+%26+Machine+Learning;%3E+Kalimantan+Institute+of+Technology" alt="Typing Terminal" />
+        <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=15&duration=2800&pause=1000&color=79C0FF&vCenter=true&width=430&height=26&lines=%3E+Beginner+Programmer;%3E+Data+Science+%26+Machine+Learning;%3E+Kalimantan+Institute+of+Technology" alt="Typing Terminal" />
       </p>
       <p>
         I am a beginner programmer with an interest in <strong>data science</strong> and <strong>machine learning</strong>.
       </p>
       <p>
+        <code>🎓 EDUCATION</code> &nbsp;<strong>Kalimantan Institute of Technology</strong> <sub>(Undergraduate)</sub><br/>
+        <code>🎯 FOCUS</code> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<strong>Data Science & Machine Learning</strong>
+      </p>
+      <br/>
+      <p>
         <a href="https://instagram.com/gkitemnina" target="_blank">
           <img src="https://img.shields.io/badge/Instagram-%40gkitemnina-161b22?style=for-the-badge&logo=instagram&logoColor=E4405F" alt="Instagram" />
         </a>
-        <img src="https://komarev.com/ghpvc/?username=anindyariza&label=VIEWS&color=58A6FF&style=for-the-badge" alt="Profile Views" />
+        <img src="https://komarev.com/ghpvc/?username=anindyariza&label=VIEWS&color=3B82F6&style=for-the-badge" alt="Profile Views" />
       </p>
     </td>
-    <td width="38%" valign="middle">
-      <p>
-        <code>🎓 EDUCATION</code><br/>
-        <strong>Kalimantan Institute of Technology</strong><br/>
-        <sub>Undergraduate Student</sub>
-      </p>
-      <p>
-        <code>🎯 INTERESTS</code><br/>
-        <strong>Data Science & Machine Learning</strong><br/>
-        <sub>Core Focus Areas</sub>
-      </p>
+    <td width="37%" align="center" valign="bottom">
+      <img src="./character.png" width="235px" alt="Character Illustration" />
     </td>
   </tr>
 </table>
@@ -79,8 +75,6 @@
     </td>
   </tr>
 </table>
-
-<br/>
 
 <!-- Bottom Animated Accent Line -->
 <div align="center">
