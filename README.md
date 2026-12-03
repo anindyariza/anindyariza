@@ -1,5 +1,5 @@
-<!-- Character Illustration Calibrated to Compact Layout -->
-<img align="right" width="235px" src="./character.png" alt="Character Illustration" />
+<!-- Character Illustration Flush to Footer -->
+<img align="right" width="275px" src="./character.png" alt="Character Illustration" />
 
 <!-- Hero Introduction -->
 <h3>
@@ -56,5 +56,5 @@
   <img src="https://img.shields.io/badge/Photoshop-161b22?style=flat-square&logo=adobephotoshop&logoColor=31A8FF" alt="Photoshop" />
 </p>
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0d1117,50:1f6feb,84:79c0ff,100:0d1117&height=6" width="100%" alt="Compact Footer Line" />
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0d1117,50:1f6feb,82:79c0ff,100:0d1117&height=6" width="100%" alt="Compact Footer Line" />
 </div>
