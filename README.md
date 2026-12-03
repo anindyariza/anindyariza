@@ -1,14 +1,14 @@
-<!-- Character Illustration Floating Seamlessly on the Right -->
-<img align="right" width="240px" src="./character.png" alt="Character Illustration" />
+<!-- Character Illustration Aligned to Hero Height -->
+<img align="right" width="155px" src="./character.png" alt="Character Illustration" />
 
-<!-- Hero Introduction -->
-<h2>
+<!-- Hero Introduction (Using H3 to avoid GitHub's full-width H2 underline) -->
+<h3>
   Hi, I'm Anindya 
-  <img src="https://raw.githubusercontent.com/MartinHeinz/MartinHeinz/master/wave.gif" width="28px" alt="Waving Hand" />
-</h2>
+  <img src="https://raw.githubusercontent.com/MartinHeinz/MartinHeinz/master/wave.gif" width="24px" alt="Waving Hand" />
+</h3>
 
 <p>
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=15&duration=2800&pause=1000&color=79C0FF&vCenter=true&width=420&height=26&lines=%3E+Beginner+Programmer;%3E+Data+Science+%26+Machine+Learning;%3E+Kalimantan+Institute+of+Technology" alt="Typing Terminal" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=15&duration=2800&pause=1000&color=79C0FF&vCenter=true&width=410&height=26&lines=%3E+Beginner+Programmer;%3E+Data+Science+%26+Machine+Learning;%3E+Kalimantan+Institute+of+Technology" alt="Typing Terminal" />
 </p>
 
 <p>
@@ -16,8 +16,8 @@
 </p>
 
 <p>
-  <code>🎓 UNIVERSITY</code> &nbsp;<strong>Kalimantan Institute of Technology</strong> <sub>(Undergraduate)</sub><br/>
-  <code>🎯 INTERESTS</code> &nbsp;&nbsp;<strong>Data Science & Machine Learning</strong>
+  🎓 <strong>Kalimantan Institute of Technology</strong> <sub>(Undergraduate)</sub><br/>
+  🎯 <strong>Data Science & Machine Learning</strong>
 </p>
 
 <p>
@@ -29,11 +29,11 @@
 
 <br/>
 
-<!-- Tech Stack Section (Borderless) -->
-<h3><code>⚡ LANGUAGES & TOOLS</code></h3>
+<!-- Tech Stack Section -->
+<h3>⚡ Languages & Tools</h3>
 
 <p>
-  <code>Languages</code><br/>
+  <sub><strong>LANGUAGES</strong></sub><br/>
   <img src="https://img.shields.io/badge/C-161b22?style=for-the-badge&logo=c&logoColor=A8B9CC" alt="C" />
   <img src="https://img.shields.io/badge/C%2B%2B-161b22?style=for-the-badge&logo=cplusplus&logoColor=00599C" alt="C++" />
   <img src="https://img.shields.io/badge/Python-161b22?style=for-the-badge&logo=python&logoColor=3776AB" alt="Python" />
@@ -43,7 +43,24 @@
 </p>
 
 <p>
-  <code>Frameworks & Libraries</code><br/>
+  <sub><strong>FRAMEWORKS & LIBRARIES</strong></sub><br/>
   <img src="https://img.shields.io/badge/React-161b22?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
   <img src="https://img.shields.io/badge/Next.js-161b22?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js" />
-  <img src="
+  <img src="https://img.shields.io/badge/OpenCV-161b22?style=for-the-badge&logo=opencv&logoColor=5C3EE8" alt="OpenCV" />
+  <img src="https://img.shields.io/badge/Firebase-161b22?style=for-the-badge&logo=firebase&logoColor=FFCA28" alt="Firebase" />
+</p>
+
+<p>
+  <sub><strong>OS, TOOLS & DESIGN</strong></sub><br/>
+  <img src="https://img.shields.io/badge/Linux-161b22?style=for-the-badge&logo=linux&logoColor=FCC624" alt="Linux" />
+  <img src="https://img.shields.io/badge/Git-161b22?style=for-the-badge&logo=git&logoColor=F05032" alt="Git" />
+  <img src="https://img.shields.io/badge/Figma-161b22?style=for-the-badge&logo=figma&logoColor=F24E1E" alt="Figma" />
+  <img src="https://img.shields.io/badge/Photoshop-161b22?style=for-the-badge&logo=adobephotoshop&logoColor=31A8FF" alt="Photoshop" />
+</p>
+
+<br/>
+
+<!-- Footer Wave -->
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1e3a8a,100:79c0ff&height=70&section=footer&animation=fadeIn" width="100%" alt="Footer Wave" />
+</div>
