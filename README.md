@@ -1,21 +1,20 @@
-<!-- Top Palette Accent Line -->
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:1e355e,35:5678b8,62:89b4fa,78:c8a464,90:8c2738,100:1c1a24&height=4" width="100%" alt="Top Palette Bar" />
-</div>
+<!-- Character Illustration Proportioned & Flush to Bottom Footer -->
+<img align="right" width="255px" src="./character.png" alt="Character Illustration" />
 
-<!-- Full-Width Hero Introduction -->
+<!-- Hero Introduction -->
 <h3>
   Hi, I'm Anindya 
   <img src="https://raw.githubusercontent.com/MartinHeinz/MartinHeinz/master/wave.gif" width="22px" alt="Waving Hand" />
 </h3>
 
 <p>
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=14&duration=2800&pause=1000&color=89B4FA&vCenter=true&width=420&height=22&lines=%3E+Beginner+Programmer;%3E+Data+Science+%26+Machine+Learning;%3E+Kalimantan+Institute+of+Technology" alt="Typing Terminal" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=14&duration=2800&pause=1000&color=89B4FA&vCenter=true&width=390&height=22&lines=%3E+Beginner+Programmer;%3E+Data+Science+%26+Machine+Learning;%3E+Kalimantan+Institute+of+Technology" alt="Typing Terminal" /><br/>
+  I am a beginner programmer with an interest in <strong>data science</strong> and <strong>machine learning</strong>.
 </p>
 
 <p>
-  I am a beginner programmer with an interest in <strong>data science</strong> and <strong>machine learning</strong>.<br/>
-  🎓 <strong>Kalimantan Institute of Technology</strong> <sub>(Undergraduate)</sub> &nbsp;•&nbsp; 🎯 <strong>Data Science & Machine Learning</strong>
+  🎓 <strong>Kalimantan Institute of Technology</strong> <sub>(Undergraduate)</sub><br/>
+  🎯 <strong>Data Science & Machine Learning</strong>
 </p>
 
 <p>
@@ -25,14 +24,7 @@
   <img src="https://komarev.com/ghpvc/?username=anindyariza&label=VIEWS&color=1e355e&style=flat-square" alt="Profile Views" />
 </p>
 
-<!-- Subtle Mid Divider -->
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:1e355e,50:5678b8,100:0d1117&height=2" width="100%" alt="Mid Divider" />
-</div>
-
-<!-- Bottom Section: Character Flush Right + Tech Stack Left -->
-<img align="right" width="175px" src="./character.png" alt="Character Illustration" />
-
+<!-- Compact Tech Stack Section -->
 <h3>◈ Languages & Tools</h3>
 
 <p>
@@ -61,5 +53,5 @@
   <img src="https://img.shields.io/badge/Photoshop-182032?style=flat-square&logo=adobephotoshop&logoColor=31A8FF" alt="Photoshop" />
 </p>
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1e355e,35:5678b8,62:89b4fa,78:c8a464,90:8c2738,100:1c1a24&height=65&section=footer" width="100%" alt="Animated Character Palette Footer" />
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0d1117,28:1e355e,58:5678b8,76:89b4fa,86:c8a464,93:8c2738,100:1c1a24&height=8" width="100%" alt="Character Palette Footer" />
 </div>
